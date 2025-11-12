@@ -1,0 +1,67 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Nix
+.direnv/
+result
+result-*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Debug files
+*.dSYM/
+*.pdb
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+Testing/
+
+# Nix lock file (usually committed, but can be regenerated)
+# Uncomment if you want to exclude it:
+# flake.lock
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Test outputs
+*.gcda
+*.gcno
+*.gcov
+coverage/
+coverage.info
+test-results/
+
+# CI/CD artifacts
+artifacts/
+dist/
+out/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
